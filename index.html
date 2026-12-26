@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Your Name — Portfolio</title>
-  <meta name="description" content="Personal portfolio website template." />
+  <title>Sufaid Cheriyil — Academic Editor &amp; Research Writer</title>
+  <meta name="description" content="Academic editor and researcher specializing in language editing, literature reviews, and research summaries." />
 
   <!-- Google Fonts: Playfair Display & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -18,14 +18,15 @@
       theme: {
         extend: {
           colors: {
-            cream: '#FAF8F4',
-            surface: '#FFFFFF',
-            charcoal: '#1E2220',
-            muted: '#5A615D',
-            forest: '#1F4438',
-            forestDark: '#163229',
-            gold: '#B8924A',
-            goldLight: '#F4EDE0',
+            obsidian: '#0E1110',
+            surface: '#151A18',
+            borderDark: '#232B28',
+            crisp: '#F4F6F5',
+            muted: '#A1ACA7',
+            emeraldAccent: '#2DD4A3',
+            emeraldHover: '#22BA8D',
+            emeraldDarkText: '#0B1512',
+            gold: '#D4AF6A',
           },
           fontFamily: {
             serif: ['"Playfair Display"', 'Georgia', 'serif'],
@@ -38,9 +39,16 @@
 
   <style>
     body {
-      background-color: #FAF8F4;
-      color: #1E2220;
+      background-color: #0E1110;
+      color: #F4F6F5;
       font-family: 'Inter', system-ui, sans-serif;
+    }
+
+    /* Glassmorphism translucent sticky header */
+    .glass-header {
+      background-color: rgba(14, 17, 16, 0.85);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
     }
 
     /* Subtle scroll-reveal animation */
@@ -54,42 +62,42 @@
       transform: translateY(0);
     }
 
-    /* Card hover lift */
+    /* Modern dark card hover glow & lift */
     .work-card {
       transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
     }
     .work-card:hover {
       transform: translateY(-6px);
-      box-shadow: 0 18px 36px -12px rgba(31, 68, 56, 0.12);
-      border-color: rgba(184, 146, 74, 0.55);
+      box-shadow: 0 20px 40px -15px rgba(45, 212, 163, 0.14);
+      border-color: rgba(45, 212, 163, 0.45);
     }
   </style>
 </head>
-<body class="antialiased selection:bg-forest selection:text-white">
+<body class="antialiased selection:bg-emeraldAccent selection:text-emeraldDarkText">
 
   <!-- ===================================================================== -->
   <!-- 1. STICKY TOP NAVIGATION BAR (Home, About, Work, Contact)             -->
   <!-- ===================================================================== -->
-  <header id="navbar" class="sticky top-0 z-50 w-full bg-cream/90 backdrop-blur-md border-b border-charcoal/10 transition-shadow duration-300">
+  <header id="navbar" class="sticky top-0 z-50 w-full glass-header border-b border-borderDark transition-shadow duration-300">
     <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 sm:h-20 flex items-center justify-between">
-      <!-- Brand / Logo Placeholder -->
-      <a href="#home" class="font-serif text-xl sm:text-2xl font-bold tracking-tight text-forest flex items-center gap-2">
-        <span class="w-2.5 h-2.5 rounded-full bg-gold inline-block"></span>
-        Your Name
+      <!-- Brand / Logo -->
+      <a href="#home" class="font-serif text-xl sm:text-2xl font-bold tracking-tight text-crisp flex items-center gap-2.5">
+        <span class="w-2.5 h-2.5 rounded-full bg-gold inline-block shadow-[0_0_10px_rgba(212,175,106,0.55)]"></span>
+        Sufaid Cheriyil
       </a>
 
       <!-- Desktop Navigation -->
-      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-charcoal/80">
-        <a href="#home" class="hover:text-forest transition-colors">Home</a>
-        <a href="#about" class="hover:text-forest transition-colors">About</a>
-        <a href="#work" class="hover:text-forest transition-colors">Work</a>
-        <a href="#contact" class="px-5 py-2 rounded-full bg-forest text-white hover:bg-forestDark transition-colors">
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-muted">
+        <a href="#home" class="hover:text-crisp transition-colors">Home</a>
+        <a href="#about" class="hover:text-crisp transition-colors">About</a>
+        <a href="#work" class="hover:text-crisp transition-colors">Work</a>
+        <a href="#contact" class="px-5 py-2 rounded-full bg-emeraldAccent text-emeraldDarkText font-semibold hover:bg-emeraldHover transition-colors shadow-[0_0_18px_rgba(45,212,163,0.2)]">
           Contact
         </a>
       </nav>
 
       <!-- Mobile Hamburger Button -->
-      <button id="menu-btn" aria-label="Toggle navigation menu" class="md:hidden p-2 rounded-lg text-charcoal hover:bg-charcoal/5 transition-colors">
+      <button id="menu-btn" aria-label="Toggle navigation menu" class="md:hidden p-2 rounded-lg text-crisp hover:bg-surface transition-colors">
         <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
         </svg>
@@ -100,11 +108,11 @@
     </div>
 
     <!-- Mobile Dropdown Menu -->
-    <div id="mobile-menu" class="hidden md:hidden border-t border-charcoal/10 bg-cream px-5 py-4 space-y-3 shadow-lg">
-      <a href="#home" class="mobile-link block py-2 text-base font-medium text-charcoal hover:text-forest">Home</a>
-      <a href="#about" class="mobile-link block py-2 text-base font-medium text-charcoal hover:text-forest">About</a>
-      <a href="#work" class="mobile-link block py-2 text-base font-medium text-charcoal hover:text-forest">Work</a>
-      <a href="#contact" class="mobile-link block py-2.5 text-center rounded-xl bg-forest text-white font-medium hover:bg-forestDark">Contact</a>
+    <div id="mobile-menu" class="hidden md:hidden border-t border-borderDark bg-obsidian/95 backdrop-blur-md px-5 py-4 space-y-3 shadow-2xl">
+      <a href="#home" class="mobile-link block py-2 text-base font-medium text-crisp hover:text-emeraldAccent">Home</a>
+      <a href="#about" class="mobile-link block py-2 text-base font-medium text-crisp hover:text-emeraldAccent">About</a>
+      <a href="#work" class="mobile-link block py-2 text-base font-medium text-crisp hover:text-emeraldAccent">Work</a>
+      <a href="#contact" class="mobile-link block py-2.5 text-center rounded-xl bg-emeraldAccent text-emeraldDarkText font-semibold hover:bg-emeraldHover">Contact</a>
     </div>
   </header>
 
@@ -113,57 +121,48 @@
     <!-- =================================================================== -->
     <!-- 2. HERO / HOME SECTION (#home)                                      -->
     <!-- =================================================================== -->
-    <section id="home" class="max-w-6xl mx-auto px-5 sm:px-8 pt-12 pb-16 sm:pt-20 sm:pb-24">
+    <section id="home" class="max-w-6xl mx-auto px-5 sm:px-8 pt-14 pb-16 sm:pt-24 sm:pb-24">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
 
         <!-- Left Side: Framed Profile Image -->
         <div class="lg:col-span-5 flex justify-center lg:justify-start">
           <div class="relative w-64 sm:w-72 md:w-80">
-            <!-- Subtle decorative offset border -->
-            <div class="absolute -inset-3 rounded-3xl border border-gold/45 translate-x-2 translate-y-2 pointer-events-none"></div>
+            <!-- Subtle decorative gold/emerald offset accent border -->
+            <div class="absolute -inset-3 rounded-3xl border border-gold/40 translate-x-2.5 translate-y-2.5 pointer-events-none"></div>
+            <div class="absolute -inset-1 rounded-3xl bg-gradient-to-tr from-emeraldAccent/15 via-transparent to-gold/15 blur-xl pointer-events-none"></div>
 
-            <div class="relative aspect-square w-full rounded-3xl overflow-hidden bg-surface border border-charcoal/10 shadow-xl">
+            <div class="relative aspect-square w-full rounded-3xl overflow-hidden bg-surface border border-borderDark shadow-2xl">
               <img
                 src="1798276884671_2.png"
-                onerror="this.src='https://placehold.co/640x640/E8E3D9/1F4438?text=Profile+Photo'"
-                alt="Profile photo"
+                onerror="this.src='https://placehold.co/640x640/151A18/2DD4A3?text=Sufaid+Cheriyil'"
+                alt="Sufaid Cheriyil"
                 class="w-full h-full object-cover object-top"
               />
             </div>
           </div>
         </div>
 
-        <!-- Right Side: Neutral Placeholder Headline, Subtitle & CTA -->
+        <!-- Right Side: Headline, Subtitle & CTA -->
         <div class="lg:col-span-7 text-center lg:text-left mt-4 lg:mt-0">
-          <p class="text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] text-gold mb-3">
-            Welcome
+          <p class="text-xs sm:text-sm font-semibold uppercase tracking-[0.22em] text-gold mb-3">
+            WELCOME
           </p>
-          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-charcoal leading-tight tracking-tight">
-            Your Name
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-crisp leading-tight tracking-tight">
+            Sufaid Cheriyil
           </h1>
-          <h2 class="mt-3 font-serif text-xl sm:text-2xl text-forest font-medium italic">
-            Your Headline / Role
+          <h2 class="mt-3 font-serif text-xl sm:text-2xl text-emeraldAccent font-medium italic">
+            Academic Editor &amp; Research Writer
           </h2>
           <p class="mt-6 text-base sm:text-lg text-muted leading-relaxed max-w-2xl mx-auto lg:mx-0">
-            Short introduction goes here. Replace this text with a concise overview of what you do, who you help, and what makes your work stand out.
+            Academic editor and researcher specializing in language editing, literature reviews, and research summaries, bringing clarity, rigor, and flow to your writing.
           </p>
 
-          <!-- Primary CTA Button linking to Contact -->
-          <div class="mt-8 flex flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-4">
-            <a
-              href="#contact"
-              class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-forest text-white text-sm font-medium shadow-sm hover:bg-forestDark transition-colors"
-            >
-              Get in Touch
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-              </svg>
+          <!-- CTA Buttons -->
+          <div class="mt-8 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+            <a href="#contact" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-emeraldAccent text-emeraldDarkText text-sm font-semibold hover:bg-emeraldHover transition-all shadow-[0_0_24px_rgba(45,212,163,0.22)] hover:shadow-[0_0_32px_rgba(45,212,163,0.35)] inline-flex items-center justify-center gap-2">
+              Get in Touch <span aria-hidden="true">&rarr;</span>
             </a>
-
-            <a
-              href="#work"
-              class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-transparent border border-forest/45 text-forest text-sm font-medium hover:bg-forest/5 transition-colors"
-            >
+            <a href="#work" class="w-full sm:w-auto px-7 py-3.5 rounded-xl border border-borderDark bg-surface/60 text-crisp text-sm font-medium hover:border-emeraldAccent/60 hover:text-emeraldAccent transition-colors inline-flex items-center justify-center">
               View Work
             </a>
           </div>
@@ -174,65 +173,35 @@
 
     <!-- Subtle Divider -->
     <div class="max-w-6xl mx-auto px-5 sm:px-8">
-      <div class="h-px bg-charcoal/10"></div>
+      <div class="h-px bg-borderDark"></div>
     </div>
 
     <!-- =================================================================== -->
     <!-- 3. ABOUT SECTION (#about)                                           -->
     <!-- =================================================================== -->
     <section id="about" class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
-
-        <!-- Left Column: Bio Placeholder -->
-        <div class="lg:col-span-6 reveal">
-          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-gold mb-2">About</p>
-          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-charcoal mb-5">
-            Your About Heading
-          </h2>
-          <div class="space-y-4 text-muted text-sm sm:text-base leading-relaxed">
-            <p>
-              Paste your bio here. Share a brief overview of your background, focus areas, and the perspective you bring to your work.
-            </p>
-            <p>
-              Use this second paragraph to highlight relevant experience, qualifications, or key milestones you would like visitors to know.
-            </p>
-            <p>
-              Add a closing line about what you are currently working on or the types of collaborations you are open to.
-            </p>
-          </div>
+      <div class="max-w-3xl mx-auto bg-surface border border-borderDark rounded-3xl p-8 sm:p-12 shadow-xl reveal">
+        <p class="text-xs font-semibold uppercase tracking-[0.22em] text-gold mb-2">About</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-crisp mb-6">
+          Hi, I’m Sufaid
+        </h2>
+        <div class="space-y-4 text-muted text-base sm:text-lg leading-relaxed">
+          <p>
+            I’m an Academic Editor &amp; Research Writer, and I do language editing, literature reviews, and research summaries for education, Humanities and social-science researchers.
+          </p>
+          <p>
+            I hold a BA and MA in English and help researchers, faculty members, and think tanks polish manuscripts, synthesize literature, and turn published papers into clear articles and social threads.
+          </p>
+          <p>
+            Every piece I work on is line-edited for grammar, flow, and scholarly tone, with references fact-checked to publication standards.
+          </p>
         </div>
-
-        <!-- Right Column: Skills & Background Placeholders -->
-        <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4 reveal">
-          <div class="bg-surface rounded-2xl p-6 border border-charcoal/10">
-            <p class="text-xs font-semibold uppercase tracking-wider text-gold mb-2">Background</p>
-            <p class="font-serif text-lg font-bold text-charcoal">Highlight One</p>
-            <p class="text-sm text-muted mt-1">Short supporting detail goes here.</p>
-          </div>
-
-          <div class="bg-surface rounded-2xl p-6 border border-charcoal/10">
-            <p class="text-xs font-semibold uppercase tracking-wider text-gold mb-2">Focus</p>
-            <p class="font-serif text-lg font-bold text-charcoal">Highlight Two</p>
-            <p class="text-sm text-muted mt-1">Short supporting detail goes here.</p>
-          </div>
-
-          <div class="bg-surface rounded-2xl p-6 border border-charcoal/10 sm:col-span-2">
-            <p class="text-xs font-semibold uppercase tracking-wider text-gold mb-3">Skills</p>
-            <div class="flex flex-wrap gap-2">
-              <span class="px-3 py-1.5 rounded-full bg-cream border border-charcoal/10 text-xs font-medium text-charcoal">Skill One</span>
-              <span class="px-3 py-1.5 rounded-full bg-cream border border-charcoal/10 text-xs font-medium text-charcoal">Skill Two</span>
-              <span class="px-3 py-1.5 rounded-full bg-cream border border-charcoal/10 text-xs font-medium text-charcoal">Skill Three</span>
-              <span class="px-3 py-1.5 rounded-full bg-cream border border-charcoal/10 text-xs font-medium text-charcoal">Skill Four</span>
-            </div>
-          </div>
-        </div>
-
       </div>
     </section>
 
     <!-- Subtle Divider -->
     <div class="max-w-6xl mx-auto px-5 sm:px-8">
-      <div class="h-px bg-charcoal/10"></div>
+      <div class="h-px bg-borderDark"></div>
     </div>
 
     <!-- =================================================================== -->
@@ -240,28 +209,30 @@
     <!-- =================================================================== -->
     <section id="work" class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
       <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16 reveal">
-        <p class="text-xs font-semibold uppercase tracking-[0.2em] text-gold mb-2">Work</p>
-        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-charcoal">
-          Projects &amp; Services
+        <p class="text-xs font-semibold uppercase tracking-[0.22em] text-gold mb-2">Work</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-crisp">
+          Projects and Services
         </h2>
         <p class="mt-3 text-muted text-sm sm:text-base">
-          Replace these placeholder cards with your featured projects or services.
+          Services that I provide through freelancing
         </p>
       </div>
 
       <!-- 3-Card Responsive Grid -->
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
 
-        <!-- CARD 1 -->
-        <article class="work-card reveal bg-surface rounded-2xl p-7 border border-charcoal/10 flex flex-col">
-          <div class="w-12 h-12 rounded-xl bg-goldLight border border-gold/30 flex items-center justify-center mb-5 text-forest font-serif font-bold text-lg">
-            01
+        <!-- CARD 1: Academic Editing -->
+        <article class="work-card reveal bg-surface rounded-2xl p-7 border border-borderDark flex flex-col">
+          <div class="w-12 h-12 rounded-xl bg-emeraldAccent/10 border border-emeraldAccent/25 flex items-center justify-center mb-5 text-emeraldAccent">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931zm0 0L19.5 7.125M18 14v4.75A2.25 2.25 0 0115.75 21H5.25A2.25 2.25 0 013 18.75V8.25A2.25 2.25 0 015.25 6H10" />
+            </svg>
           </div>
-          <h3 class="font-serif text-xl font-bold text-charcoal mb-3">Project / Service One</h3>
+          <h3 class="font-serif text-xl font-bold text-crisp mb-3">Academic Editing</h3>
           <p class="text-sm text-muted mb-6 leading-relaxed">
-            Add a concise description of this project or service, explaining what you offer or the outcome achieved.
+            Refining manuscripts for grammar, clarity, and flow to deliver polished, publication-ready prose while keeping your voice
           </p>
-          <a href="#contact" class="mt-auto inline-flex items-center gap-1.5 text-sm font-medium text-forest hover:text-gold transition-colors">
+          <a href="#contact" class="mt-auto inline-flex items-center gap-1.5 text-sm font-medium text-emeraldAccent hover:text-gold transition-colors">
             Learn More
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
@@ -269,16 +240,18 @@
           </a>
         </article>
 
-        <!-- CARD 2 -->
-        <article class="work-card reveal bg-surface rounded-2xl p-7 border border-charcoal/10 flex flex-col">
-          <div class="w-12 h-12 rounded-xl bg-goldLight border border-gold/30 flex items-center justify-center mb-5 text-forest font-serif font-bold text-lg">
-            02
+        <!-- CARD 2: Literature Reviews -->
+        <article class="work-card reveal bg-surface rounded-2xl p-7 border border-borderDark flex flex-col">
+          <div class="w-12 h-12 rounded-xl bg-emeraldAccent/10 border border-emeraldAccent/25 flex items-center justify-center mb-5 text-emeraldAccent">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
+            </svg>
           </div>
-          <h3 class="font-serif text-xl font-bold text-charcoal mb-3">Project / Service Two</h3>
+          <h3 class="font-serif text-xl font-bold text-crisp mb-3">Literature Reviews</h3>
           <p class="text-sm text-muted mb-6 leading-relaxed">
-            Add a concise description of this project or service, explaining what you offer or the outcome achieved.
+            Synthesizing peer-reviewed studies to map key debates, spot research gaps, and frame strong arguments.
           </p>
-          <a href="#contact" class="mt-auto inline-flex items-center gap-1.5 text-sm font-medium text-forest hover:text-gold transition-colors">
+          <a href="#contact" class="mt-auto inline-flex items-center gap-1.5 text-sm font-medium text-emeraldAccent hover:text-gold transition-colors">
             Learn More
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
@@ -286,16 +259,18 @@
           </a>
         </article>
 
-        <!-- CARD 3 -->
-        <article class="work-card reveal bg-surface rounded-2xl p-7 border border-charcoal/10 flex flex-col">
-          <div class="w-12 h-12 rounded-xl bg-goldLight border border-gold/30 flex items-center justify-center mb-5 text-forest font-serif font-bold text-lg">
-            03
+        <!-- CARD 3: Research Summaries -->
+        <article class="work-card reveal bg-surface rounded-2xl p-7 border border-borderDark flex flex-col">
+          <div class="w-12 h-12 rounded-xl bg-emeraldAccent/10 border border-emeraldAccent/25 flex items-center justify-center mb-5 text-emeraldAccent">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
+            </svg>
           </div>
-          <h3 class="font-serif text-xl font-bold text-charcoal mb-3">Project / Service Three</h3>
+          <h3 class="font-serif text-xl font-bold text-crisp mb-3">Research Summaries</h3>
           <p class="text-sm text-muted mb-6 leading-relaxed">
-            Add a concise description of this project or service, explaining what you offer or the outcome achieved.
+            Distilling dense research papers into clear articles, briefs, and threads that expand audience reach.
           </p>
-          <a href="#contact" class="mt-auto inline-flex items-center gap-1.5 text-sm font-medium text-forest hover:text-gold transition-colors">
+          <a href="#contact" class="mt-auto inline-flex items-center gap-1.5 text-sm font-medium text-emeraldAccent hover:text-gold transition-colors">
             Learn More
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
@@ -311,24 +286,24 @@
   <!-- ===================================================================== -->
   <!-- 5. CONTACT SECTION (#contact) & MINIMAL FOOTER                        -->
   <!-- ===================================================================== -->
-  <footer id="contact" class="bg-surface border-t border-charcoal/10">
+  <footer id="contact" class="bg-surface/40 border-t border-borderDark">
     <div class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-20">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14">
 
-        <!-- Left Column: Placeholder Links -->
+        <!-- Left Column: Contact Links -->
         <div class="lg:col-span-5 reveal">
-          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-gold mb-2">Contact</p>
-          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-charcoal">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-gold mb-2">Contact</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-crisp">
             Get in Touch
           </h2>
           <p class="mt-4 text-sm sm:text-base text-muted leading-relaxed">
-            Use the form to send a message, or replace the placeholder links below with your preferred contact channels.
+            Ready to work together? Send a message via the form, or connect directly using the links below.
           </p>
 
-          <div class="mt-8 space-y-3 text-sm">
-            <!-- Placeholder Email Link -->
-            <a href="#" class="flex items-center gap-3 text-charcoal hover:text-forest transition-colors">
-              <span class="w-9 h-9 rounded-full bg-cream border border-charcoal/10 flex items-center justify-center text-forest">
+          <div class="mt-8 space-y-3.5 text-sm">
+            <!-- Email Link -->
+            <a href="mailto:" class="flex items-center gap-3.5 text-crisp hover:text-emeraldAccent transition-colors group">
+              <span class="w-10 h-10 rounded-full bg-surface border border-borderDark group-hover:border-emeraldAccent/50 flex items-center justify-center text-emeraldAccent transition-colors">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
                 </svg>
@@ -336,9 +311,9 @@
               <span>Email</span>
             </a>
 
-            <!-- Placeholder LinkedIn Link -->
-            <a href="#" class="flex items-center gap-3 text-charcoal hover:text-forest transition-colors">
-              <span class="w-9 h-9 rounded-full bg-cream border border-charcoal/10 flex items-center justify-center text-forest">
+            <!-- LinkedIn Link -->
+            <a href="#" class="flex items-center gap-3.5 text-crisp hover:text-emeraldAccent transition-colors group">
+              <span class="w-10 h-10 rounded-full bg-surface border border-borderDark group-hover:border-emeraldAccent/50 flex items-center justify-center text-emeraldAccent transition-colors">
                 <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
                 </svg>
@@ -346,9 +321,9 @@
               <span>LinkedIn</span>
             </a>
 
-            <!-- Placeholder Resume Link -->
-            <a href="#" class="flex items-center gap-3 text-charcoal hover:text-gold transition-colors">
-              <span class="w-9 h-9 rounded-full bg-cream border border-charcoal/10 flex items-center justify-center text-gold">
+            <!-- Resume Link -->
+            <a href="#" class="flex items-center gap-3.5 text-crisp hover:text-gold transition-colors group">
+              <span class="w-10 h-10 rounded-full bg-surface border border-borderDark group-hover:border-gold/50 flex items-center justify-center text-gold transition-colors">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
                 </svg>
@@ -358,55 +333,55 @@
           </div>
         </div>
 
-        <!-- Right Column: Interactive Contact Form (No Backend Required) -->
+        <!-- Right Column: Interactive Contact Form -->
         <div class="lg:col-span-7 reveal">
-          <form id="contact-form" class="bg-cream rounded-2xl p-6 sm:p-8 border border-charcoal/10 space-y-5">
+          <form id="contact-form" class="bg-surface rounded-2xl p-6 sm:p-8 border border-borderDark space-y-5 shadow-xl">
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
               <div>
-                <label for="name" class="block text-xs font-semibold uppercase tracking-wider text-charcoal mb-2">Name</label>
+                <label for="name" class="block text-xs font-semibold uppercase tracking-wider text-muted mb-2">Name</label>
                 <input
                   id="name"
                   name="name"
                   type="text"
                   required
                   placeholder="Your full name"
-                  class="w-full px-4 py-3 rounded-xl bg-surface border border-charcoal/15 text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-forest/40 focus:border-forest"
+                  class="w-full px-4 py-3 rounded-xl bg-obsidian border border-borderDark text-sm text-crisp placeholder:text-muted/50 focus:outline-none focus:ring-2 focus:ring-emeraldAccent/40 focus:border-emeraldAccent transition-colors"
                 />
               </div>
               <div>
-                <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-charcoal mb-2">Email</label>
+                <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-muted mb-2">Email</label>
                 <input
                   id="email"
                   name="email"
                   type="email"
                   required
                   placeholder="you@example.com"
-                  class="w-full px-4 py-3 rounded-xl bg-surface border border-charcoal/15 text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-forest/40 focus:border-forest"
+                  class="w-full px-4 py-3 rounded-xl bg-obsidian border border-borderDark text-sm text-crisp placeholder:text-muted/50 focus:outline-none focus:ring-2 focus:ring-emeraldAccent/40 focus:border-emeraldAccent transition-colors"
                 />
               </div>
             </div>
 
             <div>
-              <label for="message" class="block text-xs font-semibold uppercase tracking-wider text-charcoal mb-2">Message</label>
+              <label for="message" class="block text-xs font-semibold uppercase tracking-wider text-muted mb-2">Message</label>
               <textarea
                 id="message"
                 name="message"
                 rows="4"
                 required
                 placeholder="Write your message here..."
-                class="w-full px-4 py-3 rounded-xl bg-surface border border-charcoal/15 text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-forest/40 focus:border-forest resize-y"
+                class="w-full px-4 py-3 rounded-xl bg-obsidian border border-borderDark text-sm text-crisp placeholder:text-muted/50 focus:outline-none focus:ring-2 focus:ring-emeraldAccent/40 focus:border-emeraldAccent transition-colors resize-y"
               ></textarea>
             </div>
 
             <button
               type="submit"
-              class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-forest text-white text-sm font-medium hover:bg-forestDark transition-colors shadow-sm"
+              class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-emeraldAccent text-emeraldDarkText text-sm font-semibold hover:bg-emeraldHover transition-all shadow-[0_0_20px_rgba(45,212,163,0.2)]"
             >
               Send Message
             </button>
 
             <!-- Friendly Confirmation Message (hidden until submit) -->
-            <div id="form-confirmation" class="hidden rounded-xl bg-forest/10 border border-forest/30 text-forest px-4 py-3 text-sm font-medium" role="status">
+            <div id="form-confirmation" class="hidden rounded-xl bg-emeraldAccent/10 border border-emeraldAccent/30 text-emeraldAccent px-4 py-3 text-sm font-medium" role="status">
               Thank you for your message! This demo form received your submission.
             </div>
           </form>
@@ -415,8 +390,8 @@
       </div>
 
       <!-- Minimal Copyright Footer -->
-      <div class="mt-14 pt-6 border-t border-charcoal/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-muted">
-        <p>&copy; <span id="year">2026</span> Your Name. All rights reserved.</p>
+      <div class="mt-14 pt-6 border-t border-borderDark flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-muted">
+        <p>&copy; <span id="year">2026</span> Sufaid Cheriyil. All rights reserved.</p>
       </div>
     </div>
   </footer>
@@ -453,9 +428,9 @@
     const navbar = document.getElementById('navbar');
     window.addEventListener('scroll', () => {
       if (window.scrollY > 10) {
-        navbar.classList.add('shadow-sm');
+        navbar.classList.add('shadow-lg', 'shadow-black/30');
       } else {
-        navbar.classList.remove('shadow-sm');
+        navbar.classList.remove('shadow-lg', 'shadow-black/30');
       }
     });
 
