@@ -257,12 +257,18 @@
           <p class="text-sm text-muted mb-6 leading-relaxed">
             Synthesizing peer-reviewed studies to map key debates, spot research gaps, and frame strong arguments.
           </p>
-          <a href="#contact" class="mt-auto inline-flex items-center gap-1.5 text-sm font-medium text-emeraldAccent hover:text-gold transition-colors">
-            Learn More
+          <button
+            type="button"
+            id="open-litreview-modal"
+            aria-haspopup="dialog"
+            aria-controls="litreview-modal"
+            class="mt-auto inline-flex items-center gap-1.5 text-sm font-medium text-emeraldAccent hover:text-gold transition-colors text-left cursor-pointer focus:outline-none focus:ring-2 focus:ring-emeraldAccent/50 rounded-md w-fit"
+          >
+            Know More
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>
-          </a>
+          </button>
         </article>
 
         <!-- CARD 3: Research Summaries -->
@@ -276,12 +282,18 @@
           <p class="text-sm text-muted mb-6 leading-relaxed">
             Distilling dense research papers into clear articles, briefs, and threads that expand audience reach.
           </p>
-          <a href="#contact" class="mt-auto inline-flex items-center gap-1.5 text-sm font-medium text-emeraldAccent hover:text-gold transition-colors">
-            Learn More
+          <button
+            type="button"
+            id="open-summaries-modal"
+            aria-haspopup="dialog"
+            aria-controls="summaries-modal"
+            class="mt-auto inline-flex items-center gap-1.5 text-sm font-medium text-emeraldAccent hover:text-gold transition-colors text-left cursor-pointer focus:outline-none focus:ring-2 focus:ring-emeraldAccent/50 rounded-md w-fit"
+          >
+            Know More
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>
-          </a>
+          </button>
         </article>
 
       </div>
@@ -486,17 +498,17 @@
           <div class="rounded-xl bg-obsidian border border-borderDark p-4">
             <span class="text-xs font-bold text-emeraldAccent">01</span>
             <p class="mt-1 text-sm font-medium text-crisp">Share Your Draft</p>
-            <p class="mt-1 text-xs text-muted leading-relaxed">Send your manuscript along with your target journal or style guide.</p>
+            <p class="mt-1 text-xs text-muted leading-relaxed">Send your manuscript (Word/Google Doc) along with your target journal or style guide.</p>
           </div>
           <div class="rounded-xl bg-obsidian border border-borderDark p-4">
             <span class="text-xs font-bold text-emeraldAccent">02</span>
             <p class="mt-1 text-sm font-medium text-crisp">Careful Editing</p>
-            <p class="mt-1 text-xs text-muted leading-relaxed">Line-by-line editing with Track Changes and clear margin comments.</p>
+            <p class="mt-1 text-xs text-muted leading-relaxed">Full editing pass using Track Changes and margin comments so you keep complete control.</p>
           </div>
           <div class="rounded-xl bg-obsidian border border-borderDark p-4">
             <span class="text-xs font-bold text-emeraldAccent">03</span>
             <p class="mt-1 text-sm font-medium text-crisp">Polished Return</p>
-            <p class="mt-1 text-xs text-muted leading-relaxed">Receive tracked and clean versions ready for submission.</p>
+            <p class="mt-1 text-xs text-muted leading-relaxed">Receive your original manuscript, a clean edited copy, and a review copy with Tracked Changes.</p>
           </div>
         </div>
       </div>
@@ -624,6 +636,388 @@
   </div>
 
   <!-- ===================================================================== -->
+  <!-- 7. LITERATURE REVIEWS SERVICE DETAILS MODAL                           -->
+  <!-- ===================================================================== -->
+  <div
+    id="litreview-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="litreview-modal-title"
+    class="fixed inset-0 z-[100] hidden items-center justify-center p-4 sm:p-6 bg-obsidian/80 backdrop-blur-md transition-opacity duration-200"
+  >
+    <!-- Modal Panel -->
+    <div
+      id="litreview-modal-panel"
+      class="relative w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-3xl bg-surface border border-borderDark shadow-2xl shadow-black/60 p-6 sm:p-8 space-y-6"
+    >
+      <!-- Close Button -->
+      <button
+        type="button"
+        id="close-litreview-modal"
+        aria-label="Close literature review details modal"
+        class="sticky top-0 float-right z-10 w-9 h-9 rounded-full bg-obsidian/80 border border-borderDark text-muted hover:text-crisp hover:border-emeraldAccent/50 flex items-center justify-center transition-colors cursor-pointer"
+      >
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <!-- Header -->
+      <div class="pr-10">
+        <p class="text-xs font-semibold uppercase tracking-[0.22em] text-gold mb-1.5">
+          Service Details
+        </p>
+        <h3 id="litreview-modal-title" class="font-serif text-2xl sm:text-3xl font-bold text-crisp">
+          Literature Reviews
+        </h3>
+      </div>
+
+      <div class="h-px bg-borderDark"></div>
+
+      <!-- Section 1: What's Included -->
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-[0.18em] text-gold mb-3">
+          What’s Included
+        </h4>
+        <ul class="space-y-2.5 text-sm text-muted">
+          <li class="flex items-start gap-2.5">
+            <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-emeraldAccent shrink-0"></span>
+            <span><strong class="text-crisp font-medium">Comprehensive Literature Search:</strong> Sourcing 25–40 peer-reviewed papers combining recent studies, high-citation works, and foundational classics.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-emeraldAccent shrink-0"></span>
+            <span><strong class="text-crisp font-medium">Structured Extraction Table:</strong> Organizing each study’s research question, methodology, sample, main findings, and limitations.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-emeraldAccent shrink-0"></span>
+            <span><strong class="text-crisp font-medium">Thematic Synthesis &amp; Gap Analysis:</strong> Grouping studies by key debates to clearly pinpoint unresolved research gaps and disagreements.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-emeraldAccent shrink-0"></span>
+            <span><strong class="text-crisp font-medium">100% Verified Citations:</strong> Every DOI and reference manually checked against Crossref and the original source.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-gold shrink-0"></span>
+            <span><strong class="text-crisp font-medium">Optional Audio Overview:</strong> A crisp, podcast-style audio summary of the review so you can listen to key debates, findings, and gaps while commuting or on the go.</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Section 2: Ideal Projects -->
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-[0.18em] text-gold mb-3">
+          Ideal Projects
+        </h4>
+        <div class="flex flex-wrap gap-2">
+          <span class="px-3 py-1.5 rounded-full bg-obsidian border border-borderDark text-xs font-medium text-crisp">Journal Manuscripts</span>
+          <span class="px-3 py-1.5 rounded-full bg-obsidian border border-borderDark text-xs font-medium text-crisp">Grant Proposals</span>
+          <span class="px-3 py-1.5 rounded-full bg-obsidian border border-borderDark text-xs font-medium text-crisp">PhD Chapters</span>
+          <span class="px-3 py-1.5 rounded-full bg-obsidian border border-borderDark text-xs font-medium text-crisp">Policy Briefs</span>
+          <span class="px-3 py-1.5 rounded-full bg-obsidian border border-borderDark text-xs font-medium text-crisp">Policy Reports</span>
+          <span class="px-3 py-1.5 rounded-full bg-obsidian border border-borderDark text-xs font-medium text-crisp">Whitepapers</span>
+          <span class="px-3 py-1.5 rounded-full bg-obsidian border border-borderDark text-xs font-medium text-crisp">Annotated Bibliographies</span>
+          <span class="px-3 py-1.5 rounded-full bg-obsidian border border-borderDark text-xs font-medium text-crisp">Research Gap Analyses</span>
+        </div>
+        <p class="mt-2.5 text-xs text-muted">
+          Tailored for Education, Humanities, and Social Science researchers, faculty, and think tanks.
+        </p>
+      </div>
+
+      <!-- Section 3: How It Works -->
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-[0.18em] text-gold mb-3">
+          How It Works
+        </h4>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div class="rounded-xl bg-obsidian border border-borderDark p-4">
+            <span class="text-xs font-bold text-emeraldAccent">01</span>
+            <p class="mt-1 text-sm font-medium text-crisp">Share Your Brief</p>
+            <p class="mt-1 text-xs text-muted leading-relaxed">Provide your research question or area of research, the purpose of the review, and your timeframe.</p>
+          </div>
+          <div class="rounded-xl bg-obsidian border border-borderDark p-4">
+            <span class="text-xs font-bold text-emeraldAccent">02</span>
+            <p class="mt-1 text-sm font-medium text-crisp">Gather &amp; Synthesize</p>
+            <p class="mt-1 text-xs text-muted leading-relaxed">I gather 25–40 peer-reviewed papers on Google Scholar, build a comparison matrix, organize studies thematically, and map core debates and gaps.</p>
+          </div>
+          <div class="rounded-xl bg-obsidian border border-borderDark p-4">
+            <span class="text-xs font-bold text-emeraldAccent">03</span>
+            <p class="mt-1 text-sm font-medium text-crisp">Verify &amp; Deliver</p>
+            <p class="mt-1 text-xs text-muted leading-relaxed">Every reference is verified via DOI/Crossref and delivered with your review draft and optional audio overview.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 4: Deliverables & Turnaround -->
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-[0.18em] text-gold mb-3">
+          Deliverables &amp; Turnaround
+        </h4>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+          <div class="rounded-xl bg-obsidian border border-borderDark p-4">
+            <p class="text-xs font-semibold uppercase tracking-wider text-muted mb-1">Deliverables</p>
+            <p class="text-crisp">Thematic Review Draft + Source Extraction Matrix + Verified Reference List + Optional Audio Overview (.mp3)</p>
+          </div>
+          <div class="rounded-xl bg-obsidian border border-borderDark p-4 space-y-2">
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-wider text-muted mb-0.5">Typical Turnaround</p>
+              <p class="text-crisp">5–7 business days (may vary depending on number of papers and scope)</p>
+            </div>
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-wider text-muted mb-0.5">Formats</p>
+              <p class="text-crisp">.docx, Google Docs, .xlsx, PDF, and .mp3 (audio)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 5: Sample Work -->
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-[0.18em] text-gold mb-3">
+          Sample Work
+        </h4>
+        <div class="space-y-3">
+          <!-- Sample PDF Placeholder -->
+          <div class="rounded-xl bg-obsidian border border-borderDark p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-lg bg-emeraldAccent/10 border border-emeraldAccent/25 flex items-center justify-center text-emeraldAccent shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-sm font-medium text-crisp">Sample Literature Review (PDF)</p>
+                <p class="mt-0.5 text-xs text-muted leading-relaxed">A thematic review synthesizing peer-reviewed studies with verified citations and gap analysis.</p>
+              </div>
+            </div>
+            <span class="shrink-0 inline-flex items-center justify-center px-3.5 py-1.5 rounded-lg bg-surface border border-borderDark text-xs font-medium text-muted">
+              Coming Soon
+            </span>
+          </div>
+
+          <!-- Sample Audio Overview Placeholder -->
+          <div class="rounded-xl bg-obsidian border border-borderDark p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-lg bg-gold/10 border border-gold/25 flex items-center justify-center text-gold shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-sm font-medium text-crisp">Audio Overview Sample (MP3)</p>
+                <p class="mt-0.5 text-xs text-muted leading-relaxed">Listen to a concise briefing of key debates, findings, and gaps—ideal for commutes.</p>
+              </div>
+            </div>
+            <span class="shrink-0 inline-flex items-center justify-center px-3.5 py-1.5 rounded-lg bg-surface border border-borderDark text-xs font-medium text-muted">
+              Available on Request
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom CTA -->
+      <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <button
+          type="button"
+          id="litreview-request-quote"
+          class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-emeraldAccent text-emeraldDarkText text-sm font-semibold hover:bg-emeraldHover transition-all shadow-[0_0_20px_rgba(45,212,163,0.2)] inline-flex items-center justify-center gap-2 cursor-pointer"
+        >
+          Request a Quote <span aria-hidden="true">&rarr;</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 8. RESEARCH SUMMARIES SERVICE DETAILS MODAL                           -->
+  <!-- ===================================================================== -->
+  <div
+    id="summaries-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="summaries-modal-title"
+    class="fixed inset-0 z-[100] hidden items-center justify-center p-4 sm:p-6 bg-obsidian/80 backdrop-blur-md transition-opacity duration-200"
+  >
+    <!-- Modal Panel -->
+    <div
+      id="summaries-modal-panel"
+      class="relative w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-3xl bg-surface border border-borderDark shadow-2xl shadow-black/60 p-6 sm:p-8 space-y-6"
+    >
+      <!-- Close Button -->
+      <button
+        type="button"
+        id="close-summaries-modal"
+        aria-label="Close research summaries details modal"
+        class="sticky top-0 float-right z-10 w-9 h-9 rounded-full bg-obsidian/80 border border-borderDark text-muted hover:text-crisp hover:border-emeraldAccent/50 flex items-center justify-center transition-colors cursor-pointer"
+      >
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <!-- Header -->
+      <div class="pr-10">
+        <p class="text-xs font-semibold uppercase tracking-[0.22em] text-gold mb-1.5">
+          Service Details
+        </p>
+        <h3 id="summaries-modal-title" class="font-serif text-2xl sm:text-3xl font-bold text-crisp">
+          Research Summaries
+        </h3>
+      </div>
+
+      <div class="h-px bg-borderDark"></div>
+
+      <!-- Section 1: What's Included -->
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-[0.18em] text-gold mb-3">
+          What’s Included
+        </h4>
+        <ul class="space-y-2.5 text-sm text-muted">
+          <li class="flex items-start gap-2.5">
+            <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-emeraldAccent shrink-0"></span>
+            <span><strong class="text-crisp font-medium">300-Word Plain-Language Summary:</strong> Clear, jargon-free overview of what the study did, why it matters, and what it does not claim.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-emeraldAccent shrink-0"></span>
+            <span><strong class="text-crisp font-medium">LinkedIn Post &amp; Short Thread (X / Threads):</strong> Written in the researcher’s voice with clear post breaks for easy copy-pasting.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-emeraldAccent shrink-0"></span>
+            <span><strong class="text-crisp font-medium">60-Second Video Script:</strong> Tight, ready-to-record script ideal for Reels, Shorts, or LinkedIn video updates.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-emeraldAccent shrink-0"></span>
+            <span><strong class="text-crisp font-medium">Press Note / Media Brief:</strong> Structured summary tailored for university communications offices, journalists, or funders.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-gold shrink-0"></span>
+            <span><strong class="text-crisp font-medium">Optional Visual Add-On:</strong> Custom key-takeaway graphic/quote card (PNG) or swipeable LinkedIn carousel (PDF) to boost engagement on social platforms.</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Section 2: Ideal Projects -->
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-[0.18em] text-gold mb-3">
+          Ideal Projects
+        </h4>
+        <div class="flex flex-wrap gap-2">
+          <span class="px-3 py-1.5 rounded-full bg-obsidian border border-borderDark text-xs font-medium text-crisp">Journal Publications</span>
+          <span class="px-3 py-1.5 rounded-full bg-obsidian border border-borderDark text-xs font-medium text-crisp">Think Tank Reports</span>
+          <span class="px-3 py-1.5 rounded-full bg-obsidian border border-borderDark text-xs font-medium text-crisp">Policy Briefs</span>
+          <span class="px-3 py-1.5 rounded-full bg-obsidian border border-borderDark text-xs font-medium text-crisp">Grant Deliverables</span>
+          <span class="px-3 py-1.5 rounded-full bg-obsidian border border-borderDark text-xs font-medium text-crisp">University PR</span>
+          <span class="px-3 py-1.5 rounded-full bg-obsidian border border-borderDark text-xs font-medium text-crisp">Whitepapers</span>
+          <span class="px-3 py-1.5 rounded-full bg-obsidian border border-borderDark text-xs font-medium text-crisp">Investor Updates</span>
+          <span class="px-3 py-1.5 rounded-full bg-obsidian border border-borderDark text-xs font-medium text-crisp">Social Media Amplification</span>
+        </div>
+        <p class="mt-2.5 text-xs text-muted">
+          Ideal for researchers, faculty members, think tanks, and policy institutes expanding the reach of their published work.
+        </p>
+      </div>
+
+      <!-- Section 3: How It Works -->
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-[0.18em] text-gold mb-3">
+          How It Works
+        </h4>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div class="rounded-xl bg-obsidian border border-borderDark p-4">
+            <span class="text-xs font-bold text-emeraldAccent">01</span>
+            <p class="mt-1 text-sm font-medium text-crisp">Share Your Paper</p>
+            <p class="mt-1 text-xs text-muted leading-relaxed">Send your published paper, preprint, or final report along with your target audience and platform preferences.</p>
+          </div>
+          <div class="rounded-xl bg-obsidian border border-borderDark p-4">
+            <span class="text-xs font-bold text-emeraldAccent">02</span>
+            <p class="mt-1 text-sm font-medium text-crisp">Distill &amp; Adapt</p>
+            <p class="mt-1 text-xs text-muted leading-relaxed">I extract the core takeaway, note key limitations, and adapt it into 5 audience-ready formats in your voice.</p>
+          </div>
+          <div class="rounded-xl bg-obsidian border border-borderDark p-4">
+            <span class="text-xs font-bold text-emeraldAccent">03</span>
+            <p class="mt-1 text-sm font-medium text-crisp">Verify &amp; Deliver</p>
+            <p class="mt-1 text-xs text-muted leading-relaxed">Every figure and claim is verified against the original paper—with zero exaggeration—and delivered ready to publish.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 4: Deliverables & Turnaround -->
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-[0.18em] text-gold mb-3">
+          Deliverables &amp; Turnaround
+        </h4>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+          <div class="rounded-xl bg-obsidian border border-borderDark p-4">
+            <p class="text-xs font-semibold uppercase tracking-wider text-muted mb-1">Deliverables</p>
+            <p class="text-crisp">300-Word Summary + LinkedIn Post + Short Thread + 60-Second Video Script + Press Note (+ Optional Visual Card / Carousel)</p>
+          </div>
+          <div class="rounded-xl bg-obsidian border border-borderDark p-4 space-y-2">
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-wider text-muted mb-0.5">Typical Turnaround</p>
+              <p class="text-crisp">5 business days (for the full 5-piece package from one paper)</p>
+            </div>
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-wider text-muted mb-0.5">Formats</p>
+              <p class="text-crisp">.docx, Google Docs, PDF, and PNG (optional visual add-on)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 5: Sample Work -->
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-[0.18em] text-gold mb-3">
+          Sample Work
+        </h4>
+        <div class="space-y-3">
+          <!-- Sample Amplification Package Placeholder -->
+          <div class="rounded-xl bg-obsidian border border-borderDark p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-lg bg-emeraldAccent/10 border border-emeraldAccent/25 flex items-center justify-center text-emeraldAccent shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-sm font-medium text-crisp">Research Amplification Package Sample (PDF)</p>
+                <p class="mt-0.5 text-xs text-muted leading-relaxed">One open-access study transformed into a 300-word summary, LinkedIn post, thread, video script, and press note.</p>
+              </div>
+            </div>
+            <span class="shrink-0 inline-flex items-center justify-center px-3.5 py-1.5 rounded-lg bg-surface border border-borderDark text-xs font-medium text-muted">
+              Coming Soon
+            </span>
+          </div>
+
+          <!-- Sample Visual Card Placeholder -->
+          <div class="rounded-xl bg-obsidian border border-borderDark p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-lg bg-gold/10 border border-gold/25 flex items-center justify-center text-gold shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 001.5-1.5V6a1.5 1.5 0 00-1.5-1.5H3.75A1.5 1.5 0 002.25 6v12a1.5 1.5 0 001.5 1.5zm10.5-11.25h.008v.008h-.008V8.25zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-sm font-medium text-crisp">Visual Summary &amp; LinkedIn Carousel Sample</p>
+                <p class="mt-0.5 text-xs text-muted leading-relaxed">Clean takeaway graphics and swipeable PDF carousels designed for high readability on social feeds.</p>
+              </div>
+            </div>
+            <span class="shrink-0 inline-flex items-center justify-center px-3.5 py-1.5 rounded-lg bg-surface border border-borderDark text-xs font-medium text-muted">
+              Available on Request
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom CTA -->
+      <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <button
+          type="button"
+          id="summaries-request-quote"
+          class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-emeraldAccent text-emeraldDarkText text-sm font-semibold hover:bg-emeraldHover transition-all shadow-[0_0_20px_rgba(45,212,163,0.2)] inline-flex items-center justify-center gap-2 cursor-pointer"
+        >
+          Request a Quote <span aria-hidden="true">&rarr;</span>
+        </button>
+      </div>
+    </div>
+  </div>
   <!-- INTERACTIVE SCRIPTS                                                   -->
   <!-- ===================================================================== -->
   <script>
@@ -724,10 +1118,78 @@
       }
     });
 
-    // Close on ESC key press
+    // Literature Reviews Modal Logic
+    const litreviewModal = document.getElementById('litreview-modal');
+    const openLitreviewModalBtn = document.getElementById('open-litreview-modal');
+    const closeLitreviewModalBtn = document.getElementById('close-litreview-modal');
+    const litreviewQuoteBtn = document.getElementById('litreview-request-quote');
+
+    function openLitModal() {
+      litreviewModal.classList.remove('hidden');
+      litreviewModal.classList.add('flex');
+      document.body.classList.add('overflow-hidden');
+      closeLitreviewModalBtn.focus();
+    }
+
+    function closeLitModal() {
+      litreviewModal.classList.add('hidden');
+      litreviewModal.classList.remove('flex');
+      document.body.classList.remove('overflow-hidden');
+      openLitreviewModalBtn.focus();
+    }
+
+    if (openLitreviewModalBtn && litreviewModal && closeLitreviewModalBtn) {
+      openLitreviewModalBtn.addEventListener('click', openLitModal);
+      closeLitreviewModalBtn.addEventListener('click', closeLitModal);
+
+      litreviewModal.addEventListener('click', (e) => {
+        if (e.target === litreviewModal) {
+          closeLitModal();
+        }
+      });
+    }
+
+    // Research Summaries Modal Logic
+    const summariesModal = document.getElementById('summaries-modal');
+    const openSummariesModalBtn = document.getElementById('open-summaries-modal');
+    const closeSummariesModalBtn = document.getElementById('close-summaries-modal');
+    const summariesQuoteBtn = document.getElementById('summaries-request-quote');
+
+    function openSummariesModal() {
+      summariesModal.classList.remove('hidden');
+      summariesModal.classList.add('flex');
+      document.body.classList.add('overflow-hidden');
+      closeSummariesModalBtn.focus();
+    }
+
+    function closeSummariesModal() {
+      summariesModal.classList.add('hidden');
+      summariesModal.classList.remove('flex');
+      document.body.classList.remove('overflow-hidden');
+      openSummariesModalBtn.focus();
+    }
+
+    if (openSummariesModalBtn && summariesModal && closeSummariesModalBtn) {
+      openSummariesModalBtn.addEventListener('click', openSummariesModal);
+      closeSummariesModalBtn.addEventListener('click', closeSummariesModal);
+
+      summariesModal.addEventListener('click', (e) => {
+        if (e.target === summariesModal) {
+          closeSummariesModal();
+        }
+      });
+    }
+
+    // Close open modal on ESC key press
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && !editingModal.classList.contains('hidden')) {
-        closeModal();
+      if (e.key === 'Escape') {
+        if (!editingModal.classList.contains('hidden')) {
+          closeModal();
+        } else if (litreviewModal && !litreviewModal.classList.contains('hidden')) {
+          closeLitModal();
+        } else if (summariesModal && !summariesModal.classList.contains('hidden')) {
+          closeSummariesModal();
+        }
       }
     });
 
@@ -739,6 +1201,26 @@
         contactSection.scrollIntoView({ behavior: 'smooth' });
       }
     });
+
+    if (litreviewQuoteBtn) {
+      litreviewQuoteBtn.addEventListener('click', () => {
+        closeLitModal();
+        const contactSection = document.getElementById('contact');
+        if (contactSection) {
+          contactSection.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    }
+
+    if (summariesQuoteBtn) {
+      summariesQuoteBtn.addEventListener('click', () => {
+        closeSummariesModal();
+        const contactSection = document.getElementById('contact');
+        if (contactSection) {
+          contactSection.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    }
   </script>
 </body>
 </html>
