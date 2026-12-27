@@ -232,12 +232,18 @@
           <p class="text-sm text-muted mb-6 leading-relaxed">
             Refining manuscripts for grammar, clarity, and flow to deliver polished, publication-ready prose while keeping your voice
           </p>
-          <a href="#contact" class="mt-auto inline-flex items-center gap-1.5 text-sm font-medium text-emeraldAccent hover:text-gold transition-colors">
-            Learn More
+          <button
+            type="button"
+            id="open-editing-modal"
+            aria-haspopup="dialog"
+            aria-controls="editing-modal"
+            class="mt-auto inline-flex items-center gap-1.5 text-sm font-medium text-emeraldAccent hover:text-gold transition-colors text-left cursor-pointer focus:outline-none focus:ring-2 focus:ring-emeraldAccent/50 rounded-md w-fit"
+          >
+            Know More
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>
-          </a>
+          </button>
         </article>
 
         <!-- CARD 2: Literature Reviews -->
@@ -284,124 +290,348 @@
   </main>
 
   <!-- ===================================================================== -->
-  <!-- 5. CONTACT SECTION (#contact) & MINIMAL FOOTER                        -->
+  <!-- 5. CONTACT SECTION (#contact) & FOOTER                                -->
   <!-- ===================================================================== -->
-  <footer id="contact" class="bg-surface/40 border-t border-borderDark">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-20">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14">
+  <section id="contact" class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24 border-t border-borderDark">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
 
-        <!-- Left Column: Contact Links -->
-        <div class="lg:col-span-5 reveal">
-          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-gold mb-2">Contact</p>
-          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-crisp">
-            Get in Touch
-          </h2>
-          <p class="mt-4 text-sm sm:text-base text-muted leading-relaxed">
-            Ready to work together? Send a message via the form, or connect directly using the links below.
+      <!-- Left Column: Info & Direct Links -->
+      <div class="lg:col-span-5 reveal">
+        <p class="text-xs font-semibold uppercase tracking-[0.22em] text-gold mb-2">Contact</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-crisp">
+          Get in Touch
+        </h2>
+        <p class="mt-4 text-muted text-sm sm:text-base leading-relaxed">
+          Ready to work together? Send a message via the form, or connect directly using the links below.
+        </p>
+
+        <div class="mt-8 space-y-4">
+          <a href="mailto:you@example.com" class="flex items-center gap-3.5 text-sm text-crisp hover:text-emeraldAccent transition-colors group">
+            <span class="w-10 h-10 rounded-full bg-surface border border-borderDark flex items-center justify-center group-hover:border-emeraldAccent/50 transition-colors">
+              <svg class="w-4 h-4 text-emeraldAccent" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+              </svg>
+            </span>
+            Email
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3.5 text-sm text-crisp hover:text-emeraldAccent transition-colors group">
+            <span class="w-10 h-10 rounded-full bg-surface border border-borderDark flex items-center justify-center group-hover:border-emeraldAccent/50 transition-colors">
+              <svg class="w-4 h-4 text-emeraldAccent" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+            </span>
+            LinkedIn
+          </a>
+          <a href="#" class="flex items-center gap-3.5 text-sm text-crisp hover:text-emeraldAccent transition-colors group">
+            <span class="w-10 h-10 rounded-full bg-surface border border-borderDark flex items-center justify-center group-hover:border-emeraldAccent/50 transition-colors">
+              <svg class="w-4 h-4 text-emeraldAccent" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
+              </svg>
+            </span>
+            Resume
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Column: Contact Form -->
+      <div class="lg:col-span-7 reveal">
+        <form id="contact-form" class="bg-surface border border-borderDark rounded-3xl p-6 sm:p-8 shadow-xl space-y-5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="name" class="block text-xs font-semibold uppercase tracking-wider text-muted mb-2">Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                required
+                placeholder="Your full name"
+                class="w-full px-4 py-3 rounded-xl bg-obsidian border border-borderDark text-crisp text-sm placeholder:text-muted/50 focus:outline-none focus:border-emeraldAccent transition-colors"
+              />
+            </div>
+            <div>
+              <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-muted mb-2">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                placeholder="you@example.com"
+                class="w-full px-4 py-3 rounded-xl bg-obsidian border border-borderDark text-crisp text-sm placeholder:text-muted/50 focus:outline-none focus:border-emeraldAccent transition-colors"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label for="message" class="block text-xs font-semibold uppercase tracking-wider text-muted mb-2">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              required
+              placeholder="Write your message here..."
+              class="w-full px-4 py-3 rounded-xl bg-obsidian border border-borderDark text-crisp text-sm placeholder:text-muted/50 focus:outline-none focus:border-emeraldAccent transition-colors resize-none"
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-emeraldAccent text-emeraldDarkText text-sm font-semibold hover:bg-emeraldHover transition-all shadow-[0_0_20px_rgba(45,212,163,0.2)] cursor-pointer"
+          >
+            Send Message
+          </button>
+
+          <p id="form-confirmation" class="hidden text-sm text-emeraldAccent font-medium pt-2">
+            Thank you! Your message has been sent. I’ll get back to you soon.
           </p>
+        </form>
+      </div>
 
-          <div class="mt-8 space-y-3.5 text-sm">
-            <!-- Email Link -->
-            <a href="mailto:" class="flex items-center gap-3.5 text-crisp hover:text-emeraldAccent transition-colors group">
-              <span class="w-10 h-10 rounded-full bg-surface border border-borderDark group-hover:border-emeraldAccent/50 flex items-center justify-center text-emeraldAccent transition-colors">
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-borderDark py-8">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 text-center sm:text-left text-xs text-muted">
+      &copy; <span id="year">2026</span> Sufaid Cheriyil. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- 6. ACADEMIC EDITING SERVICE DETAILS MODAL                             -->
+  <!-- ===================================================================== -->
+  <div
+    id="editing-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="editing-modal-title"
+    class="fixed inset-0 z-[100] hidden items-center justify-center p-4 sm:p-6 bg-obsidian/80 backdrop-blur-md transition-opacity duration-200"
+  >
+    <!-- Modal Panel -->
+    <div
+      id="editing-modal-panel"
+      class="relative w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-3xl bg-surface border border-borderDark shadow-2xl shadow-black/60 p-6 sm:p-8 space-y-6"
+    >
+      <!-- Close Button -->
+      <button
+        type="button"
+        id="close-editing-modal"
+        aria-label="Close service details modal"
+        class="sticky top-0 float-right z-10 w-9 h-9 rounded-full bg-obsidian/80 border border-borderDark text-muted hover:text-crisp hover:border-emeraldAccent/50 flex items-center justify-center transition-colors cursor-pointer"
+      >
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <!-- Header -->
+      <div class="pr-10">
+        <p class="text-xs font-semibold uppercase tracking-[0.22em] text-gold mb-1.5">
+          Service Details
+        </p>
+        <h3 id="editing-modal-title" class="font-serif text-2xl sm:text-3xl font-bold text-crisp">
+          Academic Editing
+        </h3>
+      </div>
+
+      <div class="h-px bg-borderDark"></div>
+
+      <!-- Section 1: What's Included -->
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-[0.18em] text-gold mb-3">
+          What’s Included
+        </h4>
+        <ul class="space-y-2.5 text-sm text-muted">
+          <li class="flex items-start gap-2.5">
+            <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-emeraldAccent shrink-0"></span>
+            <span><strong class="text-crisp font-medium">Line &amp; Copy Editing:</strong> Grammar, syntax, punctuation, and phrasing corrections while preserving your scholarly voice.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-emeraldAccent shrink-0"></span>
+            <span><strong class="text-crisp font-medium">Clarity &amp; Flow:</strong> Tightening wordy sentences, smoothing paragraph transitions, and strengthening academic tone.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-emeraldAccent shrink-0"></span>
+            <span><strong class="text-crisp font-medium">Consistency &amp; Citations:</strong> US/UK spelling consistency and reference formatting checks for APA, MLA, Chicago, or journal-specific guides.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-emeraldAccent shrink-0"></span>
+            <span><strong class="text-crisp font-medium">Fact-Checking &amp; Readability:</strong> Thoughtful margin comments flagging unclear arguments, missing citations, or ambiguous terms.</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Section 2: Ideal Documents -->
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-[0.18em] text-gold mb-3">
+          Ideal Documents
+        </h4>
+        <div class="flex flex-wrap gap-2">
+          <span class="px-3 py-1.5 rounded-full bg-obsidian border border-borderDark text-xs font-medium text-crisp">Journal Articles</span>
+          <span class="px-3 py-1.5 rounded-full bg-obsidian border border-borderDark text-xs font-medium text-crisp">Dissertations &amp; Theses</span>
+          <span class="px-3 py-1.5 rounded-full bg-obsidian border border-borderDark text-xs font-medium text-crisp">Conference Papers</span>
+          <span class="px-3 py-1.5 rounded-full bg-obsidian border border-borderDark text-xs font-medium text-crisp">Policy Briefs</span>
+          <span class="px-3 py-1.5 rounded-full bg-obsidian border border-borderDark text-xs font-medium text-crisp">Grant Proposals</span>
+        </div>
+        <p class="mt-2.5 text-xs text-muted">
+          Tailored for Education, Humanities, and Social Science researchers.
+        </p>
+      </div>
+
+      <!-- Section 3: How It Works -->
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-[0.18em] text-gold mb-3">
+          How It Works
+        </h4>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div class="rounded-xl bg-obsidian border border-borderDark p-4">
+            <span class="text-xs font-bold text-emeraldAccent">01</span>
+            <p class="mt-1 text-sm font-medium text-crisp">Share Your Draft</p>
+            <p class="mt-1 text-xs text-muted leading-relaxed">Send your manuscript along with your target journal or style guide.</p>
+          </div>
+          <div class="rounded-xl bg-obsidian border border-borderDark p-4">
+            <span class="text-xs font-bold text-emeraldAccent">02</span>
+            <p class="mt-1 text-sm font-medium text-crisp">Careful Editing</p>
+            <p class="mt-1 text-xs text-muted leading-relaxed">Line-by-line editing with Track Changes and clear margin comments.</p>
+          </div>
+          <div class="rounded-xl bg-obsidian border border-borderDark p-4">
+            <span class="text-xs font-bold text-emeraldAccent">03</span>
+            <p class="mt-1 text-sm font-medium text-crisp">Polished Return</p>
+            <p class="mt-1 text-xs text-muted leading-relaxed">Receive tracked and clean versions ready for submission.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 4: Deliverables & Turnaround -->
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-[0.18em] text-gold mb-3">
+          Deliverables &amp; Turnaround
+        </h4>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+          <div class="rounded-xl bg-obsidian border border-borderDark p-4">
+            <p class="text-xs font-semibold uppercase tracking-wider text-muted mb-1">Deliverables</p>
+            <p class="text-crisp">Tracked Changes + Clean Copy + Editor’s Summary Note</p>
+          </div>
+          <div class="rounded-xl bg-obsidian border border-borderDark p-4 space-y-2">
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-wider text-muted mb-0.5">Typical Turnaround</p>
+              <p class="text-crisp">3–5 business days</p>
+            </div>
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-wider text-muted mb-0.5">Formats</p>
+              <p class="text-crisp">.docx &amp; Google Docs</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 5: Sample Work (PDF Downloads/Previews) -->
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-[0.18em] text-gold mb-3">
+          Sample Work
+        </h4>
+        <div class="space-y-3">
+          <!-- Sample PDF Card 1: Light Edit -->
+          <div class="rounded-xl bg-obsidian border border-borderDark p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-lg bg-emeraldAccent/10 border border-emeraldAccent/25 flex items-center justify-center text-emeraldAccent shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
                 </svg>
-              </span>
-              <span>Email</span>
+              </div>
+              <div>
+                <p class="text-sm font-medium text-crisp">Light Edit Sample (PDF)</p>
+                <p class="mt-0.5 text-xs text-muted leading-relaxed">Tracked changes focusing on grammar, spelling, punctuation, and minor phrasing fixes.</p>
+              </div>
+            </div>
+            <a
+              href="samples/light-edit-sample.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="shrink-0 inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-lg bg-surface border border-borderDark text-xs font-medium text-emeraldAccent hover:border-emeraldAccent/50 hover:text-crisp transition-colors"
+            >
+              View PDF
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+              </svg>
             </a>
+          </div>
 
-            <!-- LinkedIn Link -->
-            <a href="#" class="flex items-center gap-3.5 text-crisp hover:text-emeraldAccent transition-colors group">
-              <span class="w-10 h-10 rounded-full bg-surface border border-borderDark group-hover:border-emeraldAccent/50 flex items-center justify-center text-emeraldAccent transition-colors">
-                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
+          <!-- Sample PDF Card 2: Moderate Edit -->
+          <div class="rounded-xl bg-obsidian border border-borderDark p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-lg bg-emeraldAccent/10 border border-emeraldAccent/25 flex items-center justify-center text-emeraldAccent shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
                 </svg>
-              </span>
-              <span>LinkedIn</span>
+              </div>
+              <div>
+                <p class="text-sm font-medium text-crisp">Moderate Edit Sample (PDF)</p>
+                <p class="mt-0.5 text-xs text-muted leading-relaxed">Tracked changes improving sentence flow, clarity, academic tone, and concise wording.</p>
+              </div>
+            </div>
+            <a
+              href="samples/moderate-edit-sample.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="shrink-0 inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-lg bg-surface border border-borderDark text-xs font-medium text-emeraldAccent hover:border-emeraldAccent/50 hover:text-crisp transition-colors"
+            >
+              View PDF
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+              </svg>
             </a>
+          </div>
 
-            <!-- Resume Link -->
-            <a href="#" class="flex items-center gap-3.5 text-crisp hover:text-gold transition-colors group">
-              <span class="w-10 h-10 rounded-full bg-surface border border-borderDark group-hover:border-gold/50 flex items-center justify-center text-gold transition-colors">
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+          <!-- Sample PDF Card 3: Heavy Edit -->
+          <div class="rounded-xl bg-obsidian border border-borderDark p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-lg bg-emeraldAccent/10 border border-emeraldAccent/25 flex items-center justify-center text-emeraldAccent shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
                 </svg>
-              </span>
-              <span>Resume</span>
+              </div>
+              <div>
+                <p class="text-sm font-medium text-crisp">Heavy Edit Sample (PDF)</p>
+                <p class="mt-0.5 text-xs text-muted leading-relaxed">Deep line editing with structural reorganization, rewriting for clarity, and detailed margin notes.</p>
+              </div>
+            </div>
+            <a
+              href="samples/heavy-edit-sample.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="shrink-0 inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-lg bg-surface border border-borderDark text-xs font-medium text-emeraldAccent hover:border-emeraldAccent/50 hover:text-crisp transition-colors"
+            >
+              View PDF
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+              </svg>
             </a>
           </div>
         </div>
-
-        <!-- Right Column: Interactive Contact Form -->
-        <div class="lg:col-span-7 reveal">
-          <form id="contact-form" class="bg-surface rounded-2xl p-6 sm:p-8 border border-borderDark space-y-5 shadow-xl">
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-              <div>
-                <label for="name" class="block text-xs font-semibold uppercase tracking-wider text-muted mb-2">Name</label>
-                <input
-                  id="name"
-                  name="name"
-                  type="text"
-                  required
-                  placeholder="Your full name"
-                  class="w-full px-4 py-3 rounded-xl bg-obsidian border border-borderDark text-sm text-crisp placeholder:text-muted/50 focus:outline-none focus:ring-2 focus:ring-emeraldAccent/40 focus:border-emeraldAccent transition-colors"
-                />
-              </div>
-              <div>
-                <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-muted mb-2">Email</label>
-                <input
-                  id="email"
-                  name="email"
-                  type="email"
-                  required
-                  placeholder="you@example.com"
-                  class="w-full px-4 py-3 rounded-xl bg-obsidian border border-borderDark text-sm text-crisp placeholder:text-muted/50 focus:outline-none focus:ring-2 focus:ring-emeraldAccent/40 focus:border-emeraldAccent transition-colors"
-                />
-              </div>
-            </div>
-
-            <div>
-              <label for="message" class="block text-xs font-semibold uppercase tracking-wider text-muted mb-2">Message</label>
-              <textarea
-                id="message"
-                name="message"
-                rows="4"
-                required
-                placeholder="Write your message here..."
-                class="w-full px-4 py-3 rounded-xl bg-obsidian border border-borderDark text-sm text-crisp placeholder:text-muted/50 focus:outline-none focus:ring-2 focus:ring-emeraldAccent/40 focus:border-emeraldAccent transition-colors resize-y"
-              ></textarea>
-            </div>
-
-            <button
-              type="submit"
-              class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-emeraldAccent text-emeraldDarkText text-sm font-semibold hover:bg-emeraldHover transition-all shadow-[0_0_20px_rgba(45,212,163,0.2)]"
-            >
-              Send Message
-            </button>
-
-            <!-- Friendly Confirmation Message (hidden until submit) -->
-            <div id="form-confirmation" class="hidden rounded-xl bg-emeraldAccent/10 border border-emeraldAccent/30 text-emeraldAccent px-4 py-3 text-sm font-medium" role="status">
-              Thank you for your message! This demo form received your submission.
-            </div>
-          </form>
-        </div>
-
       </div>
 
-      <!-- Minimal Copyright Footer -->
-      <div class="mt-14 pt-6 border-t border-borderDark flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-muted">
-        <p>&copy; <span id="year">2026</span> Sufaid Cheriyil. All rights reserved.</p>
+      <!-- Bottom CTA -->
+      <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <button
+          type="button"
+          id="modal-request-quote"
+          class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-emeraldAccent text-emeraldDarkText text-sm font-semibold hover:bg-emeraldHover transition-all shadow-[0_0_20px_rgba(45,212,163,0.2)] inline-flex items-center justify-center gap-2 cursor-pointer"
+        >
+          Request a Quote <span aria-hidden="true">&rarr;</span>
+        </button>
       </div>
     </div>
-  </footer>
+  </div>
 
   <!-- ===================================================================== -->
   <!-- INTERACTIVE SCRIPTS                                                   -->
   <!-- ===================================================================== -->
   <script>
     // Set current year automatically
-    document.getElementById('year').textContent = new Date().getFullYear();
+    const yearEl = document.getElementById('year');
+    if (yearEl) {
+      yearEl.textContent = new Date().getFullYear();
+    }
 
     // Mobile hamburger menu toggle
     const menuBtn = document.getElementById('menu-btn');
@@ -453,13 +683,61 @@
     const contactForm = document.getElementById('contact-form');
     const confirmation = document.getElementById('form-confirmation');
 
-    contactForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      confirmation.classList.remove('hidden');
-      contactForm.reset();
-      setTimeout(() => {
-        confirmation.classList.add('hidden');
-      }, 6000);
+    if (contactForm && confirmation) {
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        confirmation.classList.remove('hidden');
+        contactForm.reset();
+        setTimeout(() => {
+          confirmation.classList.add('hidden');
+        }, 6000);
+      });
+    }
+
+    // Academic Editing Modal Logic
+    const editingModal = document.getElementById('editing-modal');
+    const openEditingModalBtn = document.getElementById('open-editing-modal');
+    const closeEditingModalBtn = document.getElementById('close-editing-modal');
+    const requestQuoteBtn = document.getElementById('modal-request-quote');
+
+    function openModal() {
+      editingModal.classList.remove('hidden');
+      editingModal.classList.add('flex');
+      document.body.classList.add('overflow-hidden');
+      closeEditingModalBtn.focus();
+    }
+
+    function closeModal() {
+      editingModal.classList.add('hidden');
+      editingModal.classList.remove('flex');
+      document.body.classList.remove('overflow-hidden');
+      openEditingModalBtn.focus();
+    }
+
+    openEditingModalBtn.addEventListener('click', openModal);
+    closeEditingModalBtn.addEventListener('click', closeModal);
+
+    // Close when clicking the backdrop outside the modal panel
+    editingModal.addEventListener('click', (e) => {
+      if (e.target === editingModal) {
+        closeModal();
+      }
+    });
+
+    // Close on ESC key press
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !editingModal.classList.contains('hidden')) {
+        closeModal();
+      }
+    });
+
+    // Request a Quote CTA closes modal and smoothly scrolls to #contact
+    requestQuoteBtn.addEventListener('click', () => {
+      closeModal();
+      const contactSection = document.getElementById('contact');
+      if (contactSection) {
+        contactSection.scrollIntoView({ behavior: 'smooth' });
+      }
     });
   </script>
 </body>
