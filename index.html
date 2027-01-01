@@ -345,16 +345,22 @@
         </div>
       </div>
 
-      <!-- Right Column: Contact Form -->
+      <!-- Right Column: Contact Form (connected to Google Forms) -->
       <div class="lg:col-span-7 reveal">
-        <form id="contact-form" class="bg-surface border border-borderDark rounded-3xl p-6 sm:p-8 shadow-xl space-y-5">
+        <form
+          id="contact-form"
+          action="https://docs.google.com/forms/d/179eU29GLJRdHre4NzMF86q7nnMDrTWNdvS7zM0P1jV0/formResponse"
+          method="POST"
+          target="hidden_iframe"
+          class="bg-surface border border-borderDark rounded-3xl p-6 sm:p-8 shadow-xl space-y-5"
+        >
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
             <div>
               <label for="name" class="block text-xs font-semibold uppercase tracking-wider text-muted mb-2">Name</label>
               <input
                 type="text"
                 id="name"
-                name="name"
+                name="entry.311545246"
                 required
                 placeholder="Your full name"
                 class="w-full px-4 py-3 rounded-xl bg-obsidian border border-borderDark text-crisp text-sm placeholder:text-muted/50 focus:outline-none focus:border-emeraldAccent transition-colors"
@@ -365,7 +371,7 @@
               <input
                 type="email"
                 id="email"
-                name="email"
+                name="entry.929987565"
                 required
                 placeholder="you@example.com"
                 class="w-full px-4 py-3 rounded-xl bg-obsidian border border-borderDark text-crisp text-sm placeholder:text-muted/50 focus:outline-none focus:border-emeraldAccent transition-colors"
@@ -377,7 +383,7 @@
             <label for="message" class="block text-xs font-semibold uppercase tracking-wider text-muted mb-2">Message</label>
             <textarea
               id="message"
-              name="message"
+              name="entry.213417655"
               rows="5"
               required
               placeholder="Write your message here..."
@@ -387,6 +393,7 @@
 
           <button
             type="submit"
+            id="contact-submit-btn"
             class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-emeraldAccent text-emeraldDarkText text-sm font-semibold hover:bg-emeraldHover transition-all shadow-[0_0_20px_rgba(45,212,163,0.2)] cursor-pointer"
           >
             Send Message
@@ -396,6 +403,7 @@
             Thank you! Your message has been sent. I’ll get back to you soon.
           </p>
         </form>
+        <iframe name="hidden_iframe" id="hidden_iframe" class="hidden" title="Hidden submission frame"></iframe>
       </div>
 
     </div>
@@ -1124,13 +1132,25 @@
     );
     revealElements.forEach((el) => observer.observe(el));
 
-    // Contact form confirmation message (no page reload or backend)
+    // Contact form background submission to Google Forms
     const contactForm = document.getElementById('contact-form');
+    const submitBtn = document.getElementById('contact-submit-btn');
     const confirmation = document.getElementById('form-confirmation');
+    const hiddenIframe = document.getElementById('hidden_iframe');
+    let formSubmitted = false;
 
-    if (contactForm && confirmation) {
-      contactForm.addEventListener('submit', (e) => {
-        e.preventDefault();
+    if (contactForm && confirmation && hiddenIframe && submitBtn) {
+      contactForm.addEventListener('submit', () => {
+        formSubmitted = true;
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending...';
+      });
+
+      hiddenIframe.addEventListener('load', () => {
+        if (!formSubmitted) return;
+        formSubmitted = false;
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Send Message';
         confirmation.classList.remove('hidden');
         contactForm.reset();
         setTimeout(() => {
